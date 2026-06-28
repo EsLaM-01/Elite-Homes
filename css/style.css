@@ -395,22 +395,30 @@ a {
   right: 0;
   transform: translate(50%, -50%);
 }
-.circle-300::before {
-  content: "";
-  width: 100px;
-  height: 100px;
+.transform-left {
+  left: 0;
+  bottom: 0;
+  transform: translate(-50%, 50%);
+}
+.contact span.circle-right {
+  width: 120px;
+  height: 120px;
   position: absolute;
-  background-color: #7008e7;
-  border: 2px solid var(--color-volet-bo);
-  top: 50px;
-  right: 50px;
+  background-color: transparent;
+  border: 5px solid #ddd6ff;
+  bottom: 0;
+  left: 0;
   z-index: 1;
 }
-.circle-300 {
+.contact span.circle-left {
+  width: 120px;
+  height: 120px;
   position: absolute;
-  width: 400px;
-  height: 400px;
-  border-radius: 50%;
+  background-color: transparent;
+  border: 5px solid #ddd6ff;
+  top: 125px;
+  right: 125px;
+  z-index: 1;
 }
 
 .accordion-button:not(.collapsed) {
